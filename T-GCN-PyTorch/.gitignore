@@ -153,3 +153,7 @@ lightning_logs/
 
 # Scripts
 scripts/
+
+# Large data files
+*.csv
+predictions_vs_actual.csv
